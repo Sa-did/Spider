@@ -1,194 +1,58 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ShopSpark | Modern E‑Commerce</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My E-Commerce Store</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header class="topbar">
-    <div class="logo">ShopSpark</div>
-    <nav class="nav">
-      <a href="#products">Products</a>
-      <a href="#categories">Categories</a>
-      <a href="#testimonials">Reviews</a>
-      <a href="#cta" class="btn btn--ghost">Get Started</a>
-    </nav>
-  </header>
+    <header>
+        <h1>My Store</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#cart">Cart</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-  <main>
-    <section class="hero">
-      <div class="hero__text">
-        <p class="eyebrow">New Season • Up to 50% off</p>
-        <h1>Everything you need to look great and feel confident.</h1>
-        <p class="subhead">Curated picks, fast shipping, and effortless checkout on a clean, modern storefront.</p>
-        <div class="actions">
-          <a class="btn" href="#products">Shop Featured</a>
-          <a class="btn btn--ghost" href="#newsletter">Join Newsletter</a>
-        </div>
-        <div class="stats">
-          <div><strong>2M+</strong><span>Happy customers</span></div>
-          <div><strong>24h</strong><span>Fast delivery</span></div>
-          <div><strong>4.9★</strong><span>Average rating</span></div>
-        </div>
-      </div>
-      <div class="hero__card">
-        <div class="card__header">
-          <span>Trending now</span>
-          <span class="pill">New</span>
-        </div>
-        <div class="card__image"></div>
-        <div class="card__body">
-          <h3>Minimalist Leather Tote</h3>
-          <p>Premium full-grain leather with smart interior pockets.</p>
-          <div class="price-row">
-            <div>
-              <span class="price">$189</span>
-              <span class="compare">$240</span>
+    <main>
+        <section id="home">
+            <h2>Welcome to Our Store</h2>
+            <p>Discover amazing products at great prices!</p>
+        </section>
+
+        <section id="products">
+            <h2>Featured Products</h2>
+            <div class="product-grid">
+                <div class="product">
+                    <img src="https://via.placeholder.com/200" alt="Product 1">
+                    <h3>Product 1</h3>
+                    <p>$19.99</p>
+                    <button>Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="https://via.placeholder.com/200" alt="Product 2">
+                    <h3>Product 2</h3>
+                    <p>$29.99</p>
+                    <button>Add to Cart</button>
+                </div>
+                <div class="product">
+                    <img src="https://via.placeholder.com/200" alt="Product 3">
+                    <h3>Product 3</h3>
+                    <p>$39.99</p>
+                    <button>Add to Cart</button>
+                </div>
+                <!-- Add more products as needed -->
             </div>
-            <button class="btn btn--small">Add to cart</button>
-          </div>
-        </div>
-      </div>
-    </section>
+        </section>
+    </main>
 
-    <section id="products" class="section">
-      <div class="section__header">
-        <div>
-          <p class="eyebrow">Featured</p>
-          <h2>Popular picks this week</h2>
-          <p class="subhead">Handpicked items customers love right now.</p>
-        </div>
-        <a class="link" href="#">View all</a>
-      </div>
-      <div class="grid products">
-        <article class="product">
-          <div class="badge">New</div>
-          <div class="product__image img-1"></div>
-          <div class="product__body">
-            <h3>Everyday Sneakers</h3>
-            <p>Breathable knit with cloud-foam comfort.</p>
-            <div class="price-row">
-              <span class="price">$98</span>
-              <button class="btn btn--small">Add</button>
-            </div>
-          </div>
-        </article>
-        <article class="product">
-          <div class="product__image img-2"></div>
-          <div class="product__body">
-            <h3>Classic Denim Jacket</h3>
-            <p>Vintage wash, soft finish, perfect layering piece.</p>
-            <div class="price-row">
-              <span class="price">$129</span>
-              <button class="btn btn--small">Add</button>
-            </div>
-          </div>
-        </article>
-        <article class="product">
-          <div class="badge badge--dark">Sale</div>
-          <div class="product__image img-3"></div>
-          <div class="product__body">
-            <h3>Smartwatch S8</h3>
-            <p>Health tracking, GPS, and 2-day battery.</p>
-            <div class="price-row">
-              <div>
-                <span class="price">$229</span>
-                <span class="compare">$269</span>
-              </div>
-              <button class="btn btn--small">Add</button>
-            </div>
-          </div>
-        </article>
-        <article class="product">
-          <div class="product__image img-4"></div>
-          <div class="product__body">
-            <h3>Noise-Canceling Headphones</h3>
-            <p>Immersive sound, lightweight fit, 30h battery.</p>
-            <div class="price-row">
-              <span class="price">$199</span>
-              <button class="btn btn--small">Add</button>
-            </div>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section id="categories" class="section section--alt">
-      <div class="section__header">
-        <div>
-          <p class="eyebrow">Shop by category</p>
-          <h2>Find your style fast</h2>
-        </div>
-        <a class="link" href="#">Browse all</a>
-      </div>
-      <div class="grid categories">
-        <div class="category c1">
-          <h3>Apparel</h3>
-          <p>Wardrobe staples and statement pieces.</p>
-          <a class="link" href="#">Explore</a>
-        </div>
-        <div class="category c2">
-          <h3>Accessories</h3>
-          <p>Bags, jewelry, and finishing touches.</p>
-          <a class="link" href="#">Explore</a>
-        </div>
-        <div class="category c3">
-          <h3>Tech</h3>
-          <p>Smart gadgets that make life smoother.</p>
-          <a class="link" href="#">Explore</a>
-        </div>
-      </div>
-    </section>
-
-    <section id="testimonials" class="section">
-      <div class="section__header">
-        <div>
-          <p class="eyebrow">Reviews</p>
-          <h2>Loved by shoppers</h2>
-        </div>
-      </div>
-      <div class="grid testimonials">
-        <div class="testimonial">
-          <p>"Checkout was a breeze and shipping was lightning fast."</p>
-          <div class="author">— Jordan, NYC</div>
-        </div>
-        <div class="testimonial">
-          <p>"Thoughtful curation. Everything feels premium without the premium price."</p>
-          <div class="author">— Priya, Austin</div>
-        </div>
-        <div class="testimonial">
-          <p>"Customer support answered in minutes and fixed my order instantly."</p>
-          <div class="author">— Sam, Seattle</div>
-        </div>
-      </div>
-    </section>
-
-    <section id="cta" class="section section--cta">
-      <div class="cta">
-        <div>
-          <p class="eyebrow">Join free</p>
-          <h2>Unlock members-only drops</h2>
-          <p class="subhead">Get first dibs on limited releases, early sales, and weekly style edits.</p>
-        </div>
-        <form id="newsletter" class="newsletter">
-          <input type="email" placeholder="Enter your email">
-          <button type="submit" class="btn">Subscribe</button>
-        </form>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="footer__brand">ShopSpark</div>
-    <div class="footer__links">
-      <a href="#">About</a>
-      <a href="#">FAQ</a>
-      <a href="#">Shipping</a>
-      <a href="#">Contact</a>
-    </div>
-    <p class="footer__copy">© 2026 ShopSpark. All rights reserved.</p>
-  </footer>
+    <footer>
+        <p>&copy; 2023 My Store. All rights reserved.</p>
+    </footer>
 </body>
 </html>
